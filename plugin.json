@@ -1,0 +1,17 @@
+{
+  "name": "sls-customer-onboarding-handoff",
+  "displayName": "Quy trình bàn giao từ Sales sang Vận hành/CSKH sau khi ký hợp đồng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-customer-onboarding-handoff",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy trình bàn giao từ Sales sang Vận hành/CSKH sau khi ký hợp đồng - Chuẩn hóa quy trình chuyển giao thông tin khách hàng từ đội ngũ Kinh doanh sang bộ | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-customer-onboarding-handoff cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-customer-onboarding-handoff"
+  ]
+}
